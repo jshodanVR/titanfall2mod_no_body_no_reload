@@ -31,7 +31,7 @@ try {
         if (-not (Test-Path -LiteralPath $baseManifest)) { throw 'Install the official CircuitLord Titanfall2VR base mod first.' }
         $baseVersion = [string](Get-Content -Raw -LiteralPath $baseManifest | ConvertFrom-Json).version
         $selectedBuild = $config.supported_builds.PSObject.Properties[$baseVersion]
-        if (-not $selectedBuild) { throw 'Supported stable BASE MOD versions: Titanfall2VR 1.0.25 and 1.0.29. Installer version numbers are separate.' }
+        if (-not $selectedBuild) { throw ('Supported stable BASE MOD versions: Titanfall2VR ' + ($config.supported_builds.PSObject.Properties.Name -join ', ') + '. Installer version numbers are separate.') }
         $build = $selectedBuild.Value
         $dll = Join-Path $GamePath 'TF2VR\plugins\Titanfall2VR.dll'
         if (-not (Test-Path -LiteralPath $dll)) { throw 'The base VR DLL was not found.' }

@@ -20,11 +20,11 @@ Obtain and install the base mod separately from **[CircuitLord's official GitHub
 
 | Component | Version |
 | --- | --- |
-| **Required base mod: CircuitLord Titanfall2VR** | **1.0.29 stable (current); 1.0.25 stable (legacy)** |
-| Reference official installer: CircuitLordVRModInstaller | **1.2.14** (1.0.29); **1.2.12** (1.0.25) |
-| This add-on | 1.1.0 |
+| **Required base mod: CircuitLord Titanfall2VR** | **1.0.33 stable (current); 1.0.29 and 1.0.25 stable (legacy)** |
+| Reference official installer: CircuitLordVRModInstaller | **1.2.16** (1.0.33); **1.2.14** (1.0.29); **1.2.12** (1.0.25) |
+| This add-on | 1.2.0 |
 
-**1.0.29 and 1.0.25 are VR mod versions; 1.2.14 and 1.2.12 are installer versions. They are different version numbers.** Select a supported stable Titanfall2VR version and check the version actually installed. The patcher chooses the matching DLL patch and verifies its exact SHA-256. **Beta 1.0.31 and other unlisted builds are not supported.**
+**1.0.33, 1.0.29 and 1.0.25 are VR mod versions; 1.2.16, 1.2.14 and 1.2.12 are installer versions. They are different version numbers.** Select a supported stable Titanfall2VR version and check the version actually installed. The patcher chooses the matching DLL patch and verifies its exact SHA-256. **Beta 1.0.31 and other unlisted builds are not supported.**
 
 Install the game and base mod first, then launch the VR campaign at least once and confirm that it works.
 
@@ -57,7 +57,7 @@ Titanfall2/TF2VR/mods/titanfall2mod_no_body_no_reload/
 
 ### Updating from the previous add-on
 
-After installing the official **1.0.29 stable** base mod, close the game and run the new **Install.cmd**. If the previous add-on has a valid installation receipt and its model files are intact, the patcher upgrades it, archives the old base DLL backup and saves the original 1.0.29 DLL for future recovery. Uninstalling then restores **1.0.29**, not 1.0.25. Modified or unrecognized files stop the upgrade.
+After installing the official **1.0.33 stable** base mod, close the game and run the new **Install.cmd**. If the previous add-on has a valid installation receipt and its model files are intact, the patcher upgrades it, archives the old base DLL backup and saves the original 1.0.33 DLL for future recovery. Uninstalling then restores **1.0.33**, not an earlier DLL. Modified or unrecognized files stop the upgrade.
 
 ### Uninstalling
 
@@ -75,7 +75,7 @@ Automatic reloading changes three calls in the compatible DLL. Hands-only geomet
 
 ### Compatibility and limitations
 
-- Automatic reload and hands-only geometry confirmed in-game on Titanfall2VR **1.0.29 stable**, with support retained for the previously tested **1.0.25 stable**. Exact build and model hashes are listed in `compatibility.json`.
+- Titanfall2VR **1.0.33 stable**: exact DLL and reload routines checked; post-patch VR confirmation pending. Hands-only geometry remains the same. Support is retained for the in-game-tested **1.0.29 and 1.0.25 stable** builds. Exact build and model hashes are listed in `compatibility.json`.
 - File validation does not replace testing every headset/controller combination or every campaign sequence.
 - Base mod updates may replace the DLL. Uninstall this add-on before updating; a newer base mod version requires a new compatibility assessment.
 - Avoid other modifications that replace the same pilot models. The patcher does not modify saved games.
@@ -116,11 +116,11 @@ La mod base deve essere ottenuta e installata separatamente dal **[GitHub uffici
 
 | Componente | Versione |
 | --- | --- |
-| **Mod base obbligatoria: CircuitLord Titanfall2VR** | **1.0.29 stabile (attuale); 1.0.25 stabile (precedente)** |
-| Installer ufficiale di riferimento: CircuitLordVRModInstaller | **1.2.14** (1.0.29); **1.2.12** (1.0.25) |
-| Questo add-on | 1.1.0 |
+| **Mod base obbligatoria: CircuitLord Titanfall2VR** | **1.0.33 stabile (attuale); 1.0.29 e 1.0.25 stabili (precedenti)** |
+| Installer ufficiale di riferimento: CircuitLordVRModInstaller | **1.2.16** (1.0.33); **1.2.14** (1.0.29); **1.2.12** (1.0.25) |
+| Questo add-on | 1.2.0 |
 
-**1.0.29 e 1.0.25 sono versioni della mod VR; 1.2.14 e 1.2.12 sono versioni dell'installer. Sono numeri diversi.** Selezionare una versione stabile supportata di Titanfall2VR e controllare quella effettivamente installata. Il patcher sceglie la modifica corretta per la DLL e ne verifica lo SHA-256 esatto. **La beta 1.0.31 e le altre versioni non elencate non sono supportate.**
+**1.0.33, 1.0.29 e 1.0.25 sono versioni della mod VR; 1.2.16, 1.2.14 e 1.2.12 sono versioni dell'installer. Sono numeri diversi.** Selezionare una versione stabile supportata di Titanfall2VR e controllare quella effettivamente installata. Il patcher sceglie la modifica corretta per la DLL e ne verifica lo SHA-256 esatto. **La beta 1.0.31 e le altre versioni non elencate non sono supportate.**
 
 Installare prima il gioco e la mod base, quindi avviare la campagna VR almeno una volta e verificarne il funzionamento.
 
@@ -153,7 +153,7 @@ Titanfall2/TF2VR/mods/titanfall2mod_no_body_no_reload/
 
 ### Aggiornamento dall'add-on precedente
 
-Dopo aver installato la mod base ufficiale **1.0.29 stabile**, chiudere il gioco ed eseguire il nuovo **Install.cmd**. Se l'add-on precedente ha una ricevuta valida e modelli intatti, il patcher lo aggiorna, archivia il vecchio backup della DLL e salva l'originale 1.0.29 per il ripristino. La disinstallazione ripristina quindi la **1.0.29**, non la 1.0.25. File modificati o non riconosciuti bloccano l'aggiornamento.
+Dopo aver installato la mod base ufficiale **1.0.33 stabile**, chiudere il gioco ed eseguire il nuovo **Install.cmd**. Se l'add-on precedente ha una ricevuta valida e modelli intatti, il patcher lo aggiorna, archivia il vecchio backup della DLL e salva l'originale 1.0.33 per il ripristino. La disinstallazione ripristina quindi la **1.0.33**, non una DLL precedente. File modificati o non riconosciuti bloccano l'aggiornamento.
 
 ### Ripristino
 
@@ -171,7 +171,7 @@ La ricarica automatica modifica tre chiamate della DLL compatibile. La modalità
 
 ### Compatibilità e limiti
 
-- Ricarica automatica e corpo nascosto confermati in gioco sulla **1.0.29 stabile**; mantenuto il supporto alla **1.0.25 stabile** già provata. Gli hash delle build e dei modelli sono in `compatibility.json`.
+- Titanfall2VR **1.0.33 stabile**: DLL esatta e routine della ricarica verificate; conferma VR dopo la patch ancora in attesa. I modelli solo mani restano gli stessi. Mantenuto il supporto alle **1.0.29 e 1.0.25 stabili** già provate in gioco. Gli hash delle build e dei modelli sono in `compatibility.json`.
 - La verifica dei file non sostituisce una prova su ogni visore/controller e in ogni sequenza della campagna.
 - Gli aggiornamenti della mod base possono sostituire la DLL. Prima di aggiornare, disinstallare questo add-on; una nuova versione della mod richiede una nuova verifica di compatibilità.
 - Evitare altre modifiche che sostituiscono gli stessi modelli del pilota. Il patcher non modifica i salvataggi.

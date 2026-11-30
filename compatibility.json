@@ -1,26 +1,26 @@
 {
   "project": "titanfall2mod_no_body_no_reload",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "required_mod": "CircuitLord Titanfall2VR",
-  "required_mod_version": "1.0.29",
-  "installer_reference_version": "1.2.14",
-  "dll_original_sha256": "9b0d00ed4e6dbfbea2e1f860dfd9827fecb60e6a76edf1ea7872d0dca97ccb2a",
-  "dll_patched_sha256": "3b9eb4aa85899e50075bb6a75337a6470b90feb1388531e0b1a46a03b33f3b6a",
+  "required_mod_version": "1.0.33",
+  "installer_reference_version": "1.2.16",
+  "dll_original_sha256": "f8e85b51f3f6b7638fa5a4364f5a0f14c0bd6b6aa0858f7c582cbd83e32c56e1",
+  "dll_patched_sha256": "3e63ff46593864b85513924eb72dbb1e20d3ab2851d118b18de818fe9f183d36",
   "reload_calls": [
     {
-      "file_offset": 269030,
-      "rva": 272102,
-      "target_rva": 298368
+      "file_offset": 272214,
+      "rva": 275286,
+      "target_rva": 301552
     },
     {
-      "file_offset": 269112,
-      "rva": 272184,
-      "target_rva": 298368
+      "file_offset": 272296,
+      "rva": 275368,
+      "target_rva": 301552
     },
     {
-      "file_offset": 269868,
-      "rva": 272940,
-      "target_rva": 301904
+      "file_offset": 273052,
+      "rva": 276124,
+      "target_rva": 305088
     }
   ],
   "models": {
@@ -77,6 +77,28 @@
         }
       ],
       "installer_reference_version": "1.2.14"
+    },
+    "1.0.33": {
+      "dll_original_sha256": "f8e85b51f3f6b7638fa5a4364f5a0f14c0bd6b6aa0858f7c582cbd83e32c56e1",
+      "dll_patched_sha256": "3e63ff46593864b85513924eb72dbb1e20d3ab2851d118b18de818fe9f183d36",
+      "reload_calls": [
+        {
+          "file_offset": 272214,
+          "rva": 275286,
+          "target_rva": 301552
+        },
+        {
+          "file_offset": 272296,
+          "rva": 275368,
+          "target_rva": 301552
+        },
+        {
+          "file_offset": 273052,
+          "rva": 276124,
+          "target_rva": 305088
+        }
+      ],
+      "installer_reference_version": "1.2.16"
     }
   }
 }

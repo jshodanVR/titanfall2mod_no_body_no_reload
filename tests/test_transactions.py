@@ -103,6 +103,8 @@ class Transactions(unittest.TestCase):
                          patcher.CONFIG['supported_builds']['1.0.25']['dll_original_sha256'])
         self.assertEqual(patcher.build_config('1.0.29')['dll_original_sha256'],
                          patcher.CONFIG['supported_builds']['1.0.29']['dll_original_sha256'])
+        self.assertEqual(patcher.build_config('1.0.33')['dll_original_sha256'],
+                         patcher.CONFIG['supported_builds']['1.0.33']['dll_original_sha256'])
         with self.assertRaisesRegex(ValueError,'Supported stable'):
             patcher.build_config('1.0.31')
 
@@ -115,7 +117,7 @@ class Transactions(unittest.TestCase):
                           dll_patched_sha256=patcher.digest(old_patched))
         profiles={
             '1.0.25':{k:old_config[k]for k in ('dll_original_sha256','dll_patched_sha256','reload_calls')},
-            '1.0.29':{k:self.config[k]for k in ('dll_original_sha256','dll_patched_sha256','reload_calls')}
+            self.config['required_mod_version']:{k:self.config[k]for k in ('dll_original_sha256','dll_patched_sha256','reload_calls')}
         }
         self.config['supported_builds']=profiles;old_config['supported_builds']=profiles
         old_files=dict(self.files)
